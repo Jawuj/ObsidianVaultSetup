@@ -1,11 +1,13 @@
-> [Archive] - My current setup is more minimalist, in black and white (AMOLED). Right now, I'm not using Dashboard or any of the snippets, just an “Universal MOC” and Home Tab Plugin - August 31, 2026
+> december 30 2026
 > 
-> Feel free to ask anything at my discord : sinaguaesrutayerma
+> i'm currently using the [kepano vault](https://github.com/kepano/kepano-obsidian) with a few minor modifications
+>
+> feel free to ask anything at my discord : sinaguaesrutayerma
 
 <h1>Actual Setup</h1>
 
-| ![1star](https://raw.githubusercontent.com/Jawuj/Obsidian-Vault-Setup./main/Vault%20Images/1start.jpg) | ![2daily](https://raw.githubusercontent.com/Jawuj/Obsidian-Vault-Setup./main/Vault%20Images/2daily.jpg) | ![3dash](https://raw.githubusercontent.com/Jawuj/Obsidian-Vault-Setup./main/Vault%20Images/3dash.jpg) |
-| :---: | :---: | :---: |
+| ![1star](https://raw.githubusercontent.com/Jawuj/Obsidian-Vault-Setup./main/Vault%20Images/1start.jpg) | ![2daily](https://raw.githubusercontent.com/Jawuj/Obsidian-Vault-Setup./main/Vault%20Images/2daily.jpg) |
+| :---: | :---: | 
 
 # Hi.
 Looks like you were a bit interested in my setup.
